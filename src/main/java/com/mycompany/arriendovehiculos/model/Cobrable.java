@@ -8,6 +8,6 @@ package com.mycompany.arriendovehiculos.model;
  *
  * @author Victor Ahumada V
  */
-public interface Cobrar {
-    
+public interface Cobrable {
+    double calcularTotal(int dias);
 }
