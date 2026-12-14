@@ -4,15 +4,10 @@
  */
 
 module com.mycompany.arriendovehiculos {
-    requires javafx.controls;
-    requires javafx.fxml;
     requires java.sql;
-
-    opens com.mycompany.arriendovehiculos to javafx.fxml;
-    opens com.mycompany.arriendovehiculos.controller to javafx.fxml;
-    opens com.mycompany.arriendovehiculos.model to javafx.base;
+    requires java.desktop;
+    requires java.logging;
 
     exports com.mycompany.arriendovehiculos;
-    //exports com.mycompany.arriendovehiculos.controller;
     exports com.mycompany.arriendovehiculos.model;
 }
