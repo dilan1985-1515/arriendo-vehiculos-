@@ -1,8 +1,9 @@
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
-
 package com.mycompany.arriendovehiculos;
+
+import javax.swing.SwingUtilities;
 
 /**
  *
@@ -11,6 +12,8 @@ package com.mycompany.arriendovehiculos;
 public class ArriendoVehiculos {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        SwingUtilities.invokeLater(() -> {
+            new VentanaPrincipal().setVisible(true);
+        });
     }
 }
