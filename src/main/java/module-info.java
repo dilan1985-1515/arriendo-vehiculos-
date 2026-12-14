@@ -13,6 +13,6 @@ module com.mycompany.arriendovehiculos {
     opens com.mycompany.arriendovehiculos.model to javafx.base;
 
     exports com.mycompany.arriendovehiculos;
-    exports com.mycompany.arriendovehiculos.controller;
+    //exports com.mycompany.arriendovehiculos.controller;
     exports com.mycompany.arriendovehiculos.model;
 }
