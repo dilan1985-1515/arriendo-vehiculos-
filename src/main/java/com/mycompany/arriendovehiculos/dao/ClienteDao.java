@@ -9,7 +9,6 @@ import java.util.List;
  *
  * @author Victor Ahumada V
  */
-
 public interface ClienteDao {
     List<Cliente> listarTodos();
     Cliente buscarPorRut(String rut);

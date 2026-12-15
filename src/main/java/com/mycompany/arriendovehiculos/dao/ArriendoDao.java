@@ -5,6 +5,7 @@
 package com.mycompany.arriendovehiculos.dao;
 import com.mycompany.arriendovehiculos.model.Arriendo;
 import java.util.List;
+import java.sql.SQLException;
 /**
  *
  * @author Victor Ahumada V
@@ -12,5 +13,7 @@ import java.util.List;
 public interface ArriendoDao {
     List<Arriendo> listarTodos();
     void insertar(Arriendo arriendo);
+    void actualizar(Arriendo arriendo);
     void finalizarArriendo(int idArriendo);
+    void eliminarFinalizadosPorCliente(String rut) throws SQLException;
 }

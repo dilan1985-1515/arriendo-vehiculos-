@@ -79,7 +79,13 @@ public class ArriendoRepository {
         clienteDao.actualizar(cliente);
     }
 
-    public void eliminarCliente(String rut) {
+    public void eliminarCliente(String rut) throws Exception {
+        for (Arriendo a : arriendoDao.listarTodos()) {
+            if (a.getCliente().getRut().equalsIgnoreCase(rut) && a.isActivo()) {
+                throw new Exception("No se puede eliminar: el cliente tiene un arriendo activo.");
+            }
+        }
+        arriendoDao.eliminarFinalizadosPorCliente(rut);
         clienteDao.eliminar(rut);
     }
 
@@ -117,4 +123,9 @@ public class ArriendoRepository {
             vehiculoDao.actualizarDisponibilidad(arriendo.getVehiculo().getPatente(), true);
         }
     }
+
+    public void actualizarArriendo(Arriendo arriendo) {
+        arriendoDao.actualizar(arriendo);
+    }
+
 }

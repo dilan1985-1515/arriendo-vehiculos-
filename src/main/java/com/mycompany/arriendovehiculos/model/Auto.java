@@ -9,11 +9,12 @@ package com.mycompany.arriendovehiculos.model;
  * @author Victor Ahumada V
  */
 public class Auto extends Vehiculo {
-     private int cantidadPuertas;
+
+    private int cantidadPuertas;
     private String tipoTransmision;
 
     public Auto(String patente, String marca, String modelo, int anio, double valorBaseDia, boolean disponible,
-                int cantidadPuertas, String tipoTransmision) {
+            int cantidadPuertas, String tipoTransmision) {
         super(patente, marca, modelo, anio, valorBaseDia, disponible);
         this.cantidadPuertas = cantidadPuertas;
         this.tipoTransmision = tipoTransmision;
